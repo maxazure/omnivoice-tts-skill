@@ -1,0 +1,4 @@
+interface:
+  display_name: "OmniVoice TTS"
+  short_description: "Local OmniVoice speech generation"
+  default_prompt: "Use $omnivoice-tts to generate a Chinese voiceover."
